@@ -53,23 +53,5 @@
         "import_name": "robust_laplacian",
         "required_by": ["Robust Weight Transfer"],
         "optional": true
-    },
-    {
-        "pip_name": "jedi",
-        "import_name": "jedi",
-        "required_by": ["Code Editor (Autocomplete)"],
-        "optional": true
-    },
-    {
-        "pip_name": "Pygments",
-        "import_name": "pygments",
-        "required_by": ["Code Editor (Docstring Rich Rendering)"],
-        "optional": true
-    },
-    {
-        "pip_name": "docstring-parser",
-        "import_name": "docstring_parser",
-        "required_by": ["Code Editor (Docstring Rich Rendering)"],
-        "optional": true
     }
 ]

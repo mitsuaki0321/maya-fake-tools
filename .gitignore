@@ -219,7 +219,6 @@ DEVELOP.md
 LOGGING_USAGE.md
 SETTINGS_USAGE.md
 PIE_MENU_USAGE.md
-CODE_EDITOR_CLAUDE.md
 AGENTS.md
 
 # Development tools (uv, ruff, mypy config)
@@ -230,9 +229,6 @@ uv.lock
 # Development/experimental files
 scripts/faketools/tools/common/snapshot_capture/sample_ui.py
 annotation-refactoring-plan.md
-REFACTORING_MEMO.md
-MEL_SUPPORT_PLAN.md
-CODE_EDITOR_STRUCTURE.md
 
 # Documentation output files
 docs/output/

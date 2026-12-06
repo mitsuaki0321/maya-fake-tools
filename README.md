@@ -32,7 +32,6 @@ A collection of production-ready tools for Autodesk Maya, featuring rigging, mod
 - Photoshop-like layer compositing on Maya viewports
 
 **Common Tools**
-- Python code editor with syntax highlighting and Maya integration
 - Selecter for selection filtering, hierarchical selection, and batch renaming
 - Node stocker for quick access
 - Scene optimizer for cleanup operations

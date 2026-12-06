@@ -60,21 +60,21 @@ lang-ref: unique_tool_id
 - `parent`: 親ページの `lang-ref` ID
 - `parent_title`: 親ページの表示タイトル
 
-サブページの例（Code Editor のエディタページ）:
+サブページの例（`my_tool` の設定ページ）:
 ```markdown
 ---
-title: コードエディター
+title: 設定
 hidden: true
-parent: code_editor
-parent_title: Code Editor
+parent: my_tool
+parent_title: My Tool
 lang: ja
-lang-ref: code_editor_editor
+lang-ref: my_tool_settings
 ---
 ```
 
 親ページからサブページへのリンク:
 ```markdown
-→ 詳細は [ターミナルのドキュメント](code_editor_terminal.html) を参照してください。
+→ 詳細は [設定のドキュメント](my_tool_settings.html) を参照してください。
 ```
 
 ※ 同じディレクトリ内のページは `.html` 拡張子でリンクできます。
